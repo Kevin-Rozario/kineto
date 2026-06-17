@@ -1,0 +1,29 @@
+<svg width="360" height="120" viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15171c"/>
+      <stop offset="100%" stop-color="#0c0d10"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0a84e"/>
+      <stop offset="100%" stop-color="#e8973a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="720" height="200" rx="20" fill="url(#ink)"/>
+
+  <!-- Signature mark: dots spaced at growing intervals, encoding SM-2 interval growth -->
+  <g transform="translate(56,64)">
+    <circle cx="0"   cy="0" r="6.5" fill="url(#amber)"/>
+    <circle cx="26"  cy="0" r="6.5" fill="url(#amber)" opacity="0.92"/>
+    <circle cx="64"  cy="0" r="6.5" fill="url(#amber)" opacity="0.8"/>
+    <circle cx="118" cy="0" r="6.5" fill="url(#amber)" opacity="0.62"/>
+    <circle cx="192" cy="0" r="6.5" fill="url(#amber)" opacity="0.4"/>
+
+    <line x1="0" y1="0" x2="192" y2="0" stroke="#e8973a" stroke-width="1.5" stroke-opacity="0.22"/>
+  </g>
+
+  <text x="56" y="138" font-family="Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5" fill="#f0eee6">KINETO</text>
+
+  <text x="59" y="168" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="500" letter-spacing="3" fill="#6b7280">SPACED REPETITION FOR DSA PRACTICE</text>
+</svg>
